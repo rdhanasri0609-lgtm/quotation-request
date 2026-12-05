@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>RR Industries | Quotation Request</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <section class="hero">
+
+    <div class="overlay">
+
+        <h1>RR Industries</h1>
+
+        <h2>Quotation Request Management System</h2>
+
+        <p>
+            Submit your industrial requirements and receive a customized quotation from our engineering team.
+        </p>
+
+    </div>
+
+</section>
+
+    <!-- Main Container -->
+
+    <section class="main-container">
+
+        <!-- Left Panel -->
+
+        <div class="left-panel">
+
+            <h2>Request an Industrial Quotation</h2>
+
+            <p>
+                Share your manufacturing requirements with us.
+                Our engineering experts will carefully review your
+                request and provide the best possible quotation.
+            </p>
+
+            <div class="feature-card">
+
+                <div class="feature">
+
+                    <h3>Quick Response</h3>
+
+                    <p>
+                        We will respond within 24 hours.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <h3>Engineering Support</h3>
+
+                    <p>
+                        Our specialists review every request carefully.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <h3>Secure Information</h3>
+
+                    <p>
+                        Your submitted details remain confidential.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+<form id="quoteForm"
+      action="php/submit_quote.php"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <div class="grid">
+
+        <div class="input-box">
+            <label>Full Name *</label>
+            <input type="text"
+                   name="full_name"
+                   placeholder="Enter your full name"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <label>Email Address *</label>
+            <input type="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <label>Phone Number *</label>
+            <input type="tel"
+                   name="phone"
+                   placeholder="Enter phone number"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <label>Company Name</label>
+            <input type="text"
+                   name="company"
+                   placeholder="Company name">
+        </div>
+
+        <div class="input-box">
+            <label>Requirement Type *</label>
+            <select name="requirement_type" required>
+                <option value="">Select Requirement</option>
+                <option>Manufacturing</option>
+                <option>Machining</option>
+                <option>Fabrication</option>
+                <option>Custom Design</option>
+                <option>Maintenance</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <label>Product / Part Name *</label>
+            <input type="text"
+                   name="product_name"
+                   placeholder="Product name"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <label>Estimated Quantity *</label>
+            <input type="number"
+                   name="quantity"
+                   placeholder="Quantity"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <label>Preferred Delivery</label>
+            <input type="date"
+                   name="delivery_date">
+        </div>
+
+    </div>
+
+    <div class="textarea-box">
+        <label>Description *</label>
+        <textarea
+            name="description"
+            rows="5"
+            placeholder="Describe your requirement..."
+            required></textarea>
+    </div>
+
+    <div class="upload">
+
+        <label>Upload Drawing / File</label>
+
+        <div class="upload-box">
+
+            <input type="file"
+                   id="fileInput"
+                   name="drawing_file"
+                   hidden>
+
+            <label for="fileInput" class="upload-label">
+
+                <div class="upload-icon">📄</div>
+
+                <h3>Drag & Drop Drawing Here</h3>
+
+                <p>or <span>Browse Files</span></p>
+
+                <small>
+                    Supported: PDF, DWG, STEP, JPG (Max 10 MB)
+                </small>
+
+                <div id="fileName">
+                    No file selected
+                </div>
+
+            </label>
+
+        </div>
+
+    </div>
+
+    <button type="submit">
+        Submit Request
+    </button>
+
+</form>
+
+        </div>
+
+
+
+
+
+        <!-- Right Panel -->
+
+        <div class="right-panel">
+
+            <div class="steps">
+
+                <h2>What Happens Next?</h2>
+
+                <div class="step">
+
+                    <span>01</span>
+
+                    <div>
+
+                        <h3>Request Received</h3>
+
+                        <p>Your quotation request is securely stored.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span>02</span>
+
+                    <div>
+
+                        <h3>Technical Review</h3>
+
+                        <p>Our engineers analyze your requirements.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span>03</span>
+
+                    <div>
+
+                        <h3>Quotation Sent</h3>
+
+                        <p>You receive a customized quotation.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="contact-card">
+
+                <h2>Contact Information</h2>
+
+                <p>📞 +91 9876543210</p>
+
+                <p>✉ rrindustries@gmail.com</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div id="successPopup" class="popup">
+
+    <div class="popup-content">
+
+        <div class="success-icon">✔</div>
+
+        <h2>Request Submitted Successfully</h2>
+
+        <p id="referenceText"></p>
+
+        <p id="customerText"></p>
+
+        <button id="closePopup">Close</button>
+
+    </div>
+
+</div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

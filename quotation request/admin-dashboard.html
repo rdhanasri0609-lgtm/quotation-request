@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RR Industries | Admin Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<header class="topbar">
+
+<h1>RR Industries</h1>
+
+<div>
+
+<h3>Admin Dashboard</h3>
+
+<p>Welcome, Administrator</p>
+
+<p style="font-size:13px;opacity:0.8;">
+10 July 2026 | Quotation Management System
+</p>
+
+</div>
+<button id="logoutBtn">Logout</button>
+
+</header>
+
+<section class="cards">
+
+<div class="card total-card">
+<h2>📄 Total Requests</h2>
+<h1>126</h1>
+</div>
+
+<div class="card pending-card">
+<h2>⏳ Pending</h2>
+<h1>18</h1>
+</div>
+
+<div class="card approved-card">
+<h2>✅ Approved</h2>
+<h1>82</h1>
+</div>
+
+<div class="card rejected-card">
+<h2>❌ Rejected</h2>
+<h1>6</h1>
+</div>
+
+</section>
+
+<section class="search-box">
+
+<input
+type="text"
+placeholder=Search quotation by Reference ID or Customer Name...>
+
+</section>
+
+<section class="table-section">
+
+<h2>Quotation Requests</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+
+<th>Reference ID</th>
+
+<th>Date</th>
+
+<th>Customer</th>
+
+<th>Company</th>
+
+<th>Product</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+<tbody>
+
+<tr>
+
+<td>1</td>
+
+<td>RR-2026-1001</td>
+
+<td>10-07-2026</td>
+
+<td>Dhanasri</td>
+<td>RR Industries</td>
+
+<td>Copper Sheet</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td><button class="view-btn">View</button></td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>RR-2026-1002</td>
+
+<td>09-07-2026</td>
+
+<td>ABC Engineering</td>
+<td>ABC Pvt Ltd</td>
+
+<td>Steel Pipe</td>
+
+<td><span class="approved">Approved</span></td>
+
+<td><button class="view-btn">View</button></td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>RR-2026-1003</td>
+
+<td>08-07-2026</td>
+
+<td>XYZ Industries</td>
+<td>Industrial Valve</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td><button class="view-btn">View</button></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
